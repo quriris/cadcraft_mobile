@@ -1,0 +1,254 @@
+warning: unused workspace dependency `arboard`
+  --> Cargo.toml:57:1
+   |
+57 | arboard = { version = "3.6", default-features = false }
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `arboard`
+warning: unused field `rust-version` in `workspace.package`
+  --> Cargo.toml:10:1
+   |
+10 | rust-version = "1.90"
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+  --> Cargo.toml:11:1
+   |
+11 | repository = "https://github.com/storytold/cadcraft"
+   | ^^^^^^^^^^
+   |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 3 warnings
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> xtask/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+ 9 ~ serde_json = { workspace = true }
+10 + [lints]
+11 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+ 9 ~ serde_json = { workspace = true }
+10 + [lints]
+   |
+warning: `xtask` (manifest) generated 1 warning
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling cfg-if v1.0.5
+   Compiling libm v0.2.16
+   Compiling autocfg v1.5.1
+   Compiling thiserror v2.0.21
+   Compiling syn v3.0.6
+   Compiling num-traits v0.2.19
+   Compiling once_cell v1.21.4
+   Compiling arrayvec v0.7.8
+   Compiling bitflags v2.13.2
+   Compiling smallvec v1.16.2
+   Compiling log v0.4.34
+   Compiling foldhash v0.2.0
+   Compiling libc v0.2.190
+   Compiling hashbrown v0.17.1
+   Compiling scopeguard v1.2.0
+   Compiling cfg_aliases v0.2.2
+   Compiling equivalent v1.0.2
+   Compiling syn v2.0.119
+   Compiling zerocopy v0.8.61
+   Compiling euclid v0.22.14
+   Compiling simd-adler32 v0.3.10
+   Compiling serde_core v1.0.229
+   Compiling indexmap v2.14.2
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.2
+   Compiling zmij v1.0.23
+   Compiling crossbeam-utils v0.8.23
+   Compiling itoa v1.0.18
+   Compiling parking_lot_core v0.9.12
+   Compiling serde v1.0.229
+   Compiling miniz_oxide v0.9.1
+   Compiling libloading v0.8.9
+   Compiling memchr v2.8.3
+   Compiling rustversion v1.0.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling serde_json v1.0.151
+   Compiling flate2 v1.1.10
+   Compiling lock_api v0.4.14
+   Compiling either v1.19.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling rustc-hash v1.1.0
+   Compiling parking_lot v0.12.5
+   Compiling naga v30.0.1
+   Compiling polycool v0.4.0
+   Compiling ash v0.38.0+1.3.281
+   Compiling bit-vec v0.9.1
+   Compiling bytemuck_derive v1.12.1
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.229
+   Compiling bytemuck v1.25.2
+   Compiling font-types v0.12.6
+   Compiling read-fonts v0.41.0
+   Compiling naga-types v30.0.1
+   Compiling profiling v1.0.18
+   Compiling unicode-width v0.2.2
+   Compiling rayon-core v1.13.0
+   Compiling pkg-config v0.3.34
+   Compiling wayland-sys v0.31.11
+   Compiling codespan-reporting v0.13.1
+   Compiling zerocopy-derive v0.8.61
+   Compiling color v0.3.3
+   Compiling bit-set v0.10.0
+   Compiling harfrust v0.12.0
+   Compiling kurbo v0.13.1
+   Compiling encoding_rs v0.8.42
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling byteorder v1.5.0
+   Compiling static_assertions v1.1.0
+   Compiling linebender_resource_handle v0.1.1
+   Compiling allocator-api2 v0.2.21
+   Compiling raw-window-handle v0.6.2
+   Compiling khronos-egl v6.0.0
+   Compiling version_check v0.9.5
+   Compiling ahash v0.8.12
+   Compiling wgpu-types v30.0.1
+   Compiling half v2.7.1
+   Compiling hashbrown v0.16.1
+   Compiling peniko v0.6.1
+   Compiling cadcraft-geom v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/geom)
+   Compiling dlib v0.5.3
+   Compiling guillotiere v0.7.0
+   Compiling wgpu-hal v30.0.1
+   Compiling multiversion_no_op v1.0.0
+   Compiling presser v0.3.1
+   Compiling simdutf8 v0.1.5
+   Compiling fearless_simd v0.4.1
+   Compiling core_detect v1.0.0
+   Compiling unicode-general-category v1.1.0
+   Compiling gpu-allocator v0.28.0
+   Compiling vello_common v0.1.0
+   Compiling wgpu-naga-bridge v30.0.1
+   Compiling rayon v1.12.0
+   Compiling cadcraft-color v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/color)
+   Compiling read-fonts v0.44.0
+   Compiling emath v0.36.2
+   Compiling lyon_geom v1.0.19
+   Compiling ordered-float v5.5.0
+   Compiling renderdoc-sys v1.1.0
+   Compiling arrayref v0.3.9
+   Compiling glow v0.17.0
+   Compiling bitflags v1.3.2
+   Compiling siphasher v1.0.4
+   Compiling strict-num v0.1.1
+   Compiling cadcraft-fonts v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/fonts)
+   Compiling tiny-skia-path v0.11.4
+   Compiling skrifa v0.47.0
+   Compiling phf_shared v0.11.3
+   Compiling png v0.17.16
+   Compiling lyon_path v1.0.19
+   Compiling cadcraft-doc v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/doc)
+   Compiling ecolor v0.36.2
+   Compiling vello_cpu v0.1.0
+   Compiling skrifa v0.44.0
+   Compiling wgpu-core v30.0.1
+   Compiling unicode-bidi v0.3.18
+   Compiling anyhow v1.0.104
+   Compiling litrs v1.0.0
+   Compiling nohash-hasher v0.2.0
+   Compiling self_cell v1.3.0
+   Compiling float_next_after v1.0.0
+   Compiling web-time v1.1.0
+   Compiling unicode-segmentation v1.13.3
+   Compiling winnow v1.0.4
+   Compiling epaint_default_fonts v0.36.2
+   Compiling heapless v0.8.0
+   Compiling epaint v0.36.2
+   Compiling toml_parser v1.1.3+spec-1.1.0
+   Compiling lyon_tessellation v1.0.22
+   Compiling document-features v0.2.12
+   Compiling wgpu-core-deps-windows-linux-android v30.0.1
+   Compiling tiny-skia v0.11.4
+   Compiling phf v0.11.3
+   Compiling serde_spanned v1.1.1
+   Compiling toml_datetime v1.1.1+spec-1.1.0
+   Compiling hash32 v0.3.1
+   Compiling wgpu v30.0.1
+   Compiling uuid v1.27.0
+   Compiling toml_writer v1.1.2+spec-1.1.0
+   Compiling minimal-lexical v0.2.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling nom v7.1.3
+   Compiling toml v1.1.6+spec-1.1.0
+   Compiling accesskit v0.24.1
+   Compiling cadcraft-render v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/render)
+   Compiling oem_cp v2.1.2
+   Compiling cadcraft-dxf v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/dxf)
+   Compiling itertools v0.15.0
+   Compiling memmap2 v0.9.11
+   Compiling pxfm v0.1.30
+   Compiling rustc-hash v2.1.3
+   Compiling zune-core v0.5.3
+   Compiling ryu v1.0.23
+   Compiling acadrust v0.6.4
+   Compiling zune-jpeg v0.5.15
+   Compiling type-map v0.5.1
+   Compiling moxcms v0.8.1
+   Compiling egui v0.36.2
+   Compiling cadcraft-ui-egui v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/ui-egui)
+   Compiling rstar v0.12.2
+   Compiling cadcraft-constraints v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/constraints)
+   Compiling png v0.18.1
+   Compiling byteorder-lite v0.1.0
+   Compiling craft-docpath v0.1.0 (https://github.com/storytold/craft-libs?rev=82a24b006eefa036b43c09a67fb9a3fbd17ffe63#82a24b00)
+   Compiling cadcraft-engine v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/engine)
+   Compiling image v0.25.10
+   Compiling craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=5c874d51eeb3de70e735c8ce87a59a7dedd47675#5c874d51)
+   Compiling cadcraft-dwg v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/dwg)
+   Compiling egui-wgpu v0.36.2
+   Compiling quick-xml v0.41.0
+   Compiling cadcraft-io v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/io)
+   Compiling cadcraft-android v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/apps/cadcraft-android)
+warning: unused dependency `cadcraft-ui-egui`
+  --> apps/cadcraft-android/Cargo.toml:28:1
+   |
+28 | cadcraft-ui-egui = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `cadcraft-ui-egui`
+warning: `cadcraft-android` (manifest) generated 1 warning
+    Finished `test` profile [optimized + debuginfo] target(s) in 5m 43s
+     Running unittests src/lib.rs (target/debug/build/cadcraft-android/c2e0678b4d5d555b/out/cadcraft_android-c2e0678b4d5d555b)
+
+running 17 tests
+test browser::tests::a_missing_folder_is_an_error_not_a_panic ... ok
+test browser::tests::drawings_are_recognised_by_extension ... ok
+test browser::tests::sizes_read_like_a_file_manager ... ok
+test controls::tests::an_armed_right_click_turns_one_tap_secondary ... ok
+test controls::tests::back_is_escape ... ok
+test paths::tests::the_app_folder_is_always_offered ... ok
+test controls::tests::queued_keys_are_pressed_and_released_once ... ok
+test browser::tests::folders_come_first_and_other_files_are_hidden ... ok
+test touch::tests::a_long_press_is_a_right_click_and_its_lift_is_silent ... ok
+test paths::tests::saved_names_are_safe_file_names ... ok
+test touch::tests::a_tap_clicks_and_keeps_its_position_for_a_frame ... ok
+test touch::tests::a_tap_within_one_frame_still_clicks ... ok
+test touch::tests::mouse_clicks_pass_through ... ok
+test touch::tests::resting_while_aiming_is_not_a_right_click ... ok
+test touch::tests::while_aiming_the_point_goes_where_the_finger_lifts ... ok
+test touch::tests::two_fingers_never_press ... ok
+test touch::tests::with_no_command_a_slide_is_a_drag_from_where_it_landed ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cadcraft_android
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

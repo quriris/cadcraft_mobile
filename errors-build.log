@@ -1,0 +1,10 @@
+3:warning: unused workspace dependency `arboard`
+4:  --> Cargo.toml:57:1
+6:57 | arboard = { version = "3.6", default-features = false }
+11:warning: unused field `rust-version` in `workspace.package`
+12:  --> Cargo.toml:10:1
+14:10 | rust-version = "1.90"
+19:warning: unused field `repository` in `workspace.package`
+20:  --> Cargo.toml:11:1
+22:11 | repository = "https://github.com/storytold/cadcraft"
+28:  --> xtask/Cargo.toml

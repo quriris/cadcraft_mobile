@@ -1,0 +1,542 @@
+Using package `cadcraft-android` in `/home/runner/work/cadcraft_mobile/cadcraft_mobile/apps/cadcraft-android/Cargo.toml`
+Warning: Environment variable ANDROID_SDK_ROOT is deprecated (https://developer.android.com/studio/command-line/variables#envar). It will be used until it is unset and replaced by ANDROID_HOME.
+warning: unused workspace dependency `arboard`
+  --> Cargo.toml:57:1
+   |
+57 | arboard = { version = "3.6", default-features = false }
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `arboard`
+warning: unused field `rust-version` in `workspace.package`
+  --> Cargo.toml:10:1
+   |
+10 | rust-version = "1.90"
+   | ^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+  --> Cargo.toml:11:1
+   |
+11 | repository = "https://github.com/storytold/cadcraft"
+   | ^^^^^^^^^^
+   |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 3 warnings
+warning: missing `[lints]` to inherit `[workspace.lints]`
+  --> xtask/Cargo.toml
+   = note: `cargo::missing_lints_inheritance` is set to `warn` by default
+help: to inherit `workspace.lints, add:
+   |
+ 9 ~ serde_json = { workspace = true }
+10 + [lints]
+11 + workspace = true
+   |
+help: to clarify your intent to not inherit, add:
+   |
+ 9 ~ serde_json = { workspace = true }
+10 + [lints]
+   |
+warning: `xtask` (manifest) generated 1 warning
+    Updating crates.io index
+    Updating git repository `https://github.com/storytold/craft-libs`
+     Locking 18 packages to highest Rust 1.95 compatible versions
+      Adding aho-corasick v1.1.5
+      Adding android_log-sys v0.3.2
+      Adding android_logger v0.15.1
+      Adding cesu8 v1.1.0
+      Adding env_filter v0.1.4
+      Adding jni v0.21.1 (available: v0.22.4)
+      Adding regex v1.13.2
+      Adding regex-automata v0.4.19
+      Adding regex-syntax v0.8.12
+      Adding windows-sys v0.45.0
+      Adding windows-targets v0.42.2
+      Adding windows_aarch64_gnullvm v0.42.2
+      Adding windows_aarch64_msvc v0.42.2
+      Adding windows_i686_gnu v0.42.2
+      Adding windows_i686_msvc v0.42.2
+      Adding windows_x86_64_gnu v0.42.2
+      Adding windows_x86_64_gnullvm v0.42.2
+      Adding windows_x86_64_msvc v0.42.2
+ Downloading crates ...
+  Downloaded scoped-tls v1.0.1
+  Downloaded memmap2 v0.9.11
+  Downloaded jni v0.22.4
+  Downloaded itertools v0.15.0
+  Downloaded enumn v0.1.14
+  Downloaded static_assertions v1.1.0
+  Downloaded foldhash v0.2.0
+  Downloaded emath v0.36.2
+  Downloaded tracing-core v0.1.36
+  Downloaded wayland-cursor v0.31.14
+  Downloaded wayland-sys v0.31.11
+  Downloaded errno v0.3.14
+  Downloaded wayland-protocols-misc v0.3.12
+  Downloaded euclid v0.22.14
+  Downloaded half v2.7.1
+  Downloaded typeid v1.0.3
+  Downloaded rustix v1.1.5
+  Downloaded weezl v0.1.12
+  Downloaded zlib-rs v0.6.8
+  Downloaded accesskit v0.24.1
+  Downloaded ahash v0.8.12
+  Downloaded egui-winit v0.36.2
+  Downloaded flate2 v1.1.10
+  Downloaded harfrust v0.12.0
+  Downloaded hashbrown v0.17.1
+  Downloaded syn v3.0.6
+  Downloaded unicode-width v0.2.2
+  Downloaded egui v0.36.2
+  Downloaded gethostname v1.1.0
+  Downloaded strict-num v0.1.1
+  Downloaded tiff v0.11.3
+  Downloaded tracing v0.1.44
+  Downloaded android_log-sys v0.3.2
+  Downloaded arboard v3.6.1
+  Downloaded epaint_default_fonts v0.36.2
+  Downloaded autocfg v1.5.1
+  Downloaded acadrust v0.6.4
+  Downloaded env_filter v0.1.4
+  Downloaded jni v0.21.1
+  Downloaded lyon_tessellation v1.0.22
+  Downloaded cc v1.6.0
+  Downloaded float_next_after v1.0.0
+  Downloaded thiserror-impl v2.0.21
+  Downloaded downcast-rs v1.2.1
+  Downloaded fdeflate v0.3.7
+  Downloaded itoa v1.0.18
+  Downloaded pin-project-lite v0.2.17
+  Downloaded tiny-skia v0.11.4
+  Downloaded glow v0.17.0
+  Downloaded quick-error v2.0.1
+  Downloaded rustc-hash v2.1.3
+  Downloaded cfg-if v1.0.5
+  Downloaded crossbeam-deque v0.8.8
+  Downloaded fearless_simd v0.4.1
+  Downloaded ndk v0.9.0
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded font-types v0.12.6
+  Downloaded peniko v0.6.1
+  Downloaded epaint v0.36.2
+  Downloaded jni-sys-macros v0.4.1
+  Downloaded presser v0.3.1
+  Downloaded image v0.25.10
+  Downloaded walkdir v2.5.0
+  Downloaded xkbcommon-dl v0.4.2
+  Downloaded hashbrown v0.16.1
+  Downloaded num-traits v0.2.19
+  Downloaded wayland-scanner v0.31.11
+  Downloaded hash32 v0.3.1
+  Downloaded smol_str v0.2.2
+  Downloaded gpu-allocator v0.28.0
+  Downloaded scopeguard v1.2.0
+  Downloaded thiserror v2.0.21
+  Downloaded vello_cpu v0.1.0
+  Downloaded find-msvc-tools v0.1.14
+  Downloaded toml_datetime v1.1.1+spec-1.1.0
+  Downloaded cursor-icon v1.2.0
+  Downloaded khronos-egl v6.0.0
+  Downloaded toml_writer v1.1.2+spec-1.1.0
+  Downloaded phf_shared v0.11.3
+  Downloaded serde_spanned v1.1.1
+  Downloaded unicode-general-category v1.1.0
+  Downloaded equivalent v1.0.2
+  Downloaded tiny-skia-path v0.11.4
+  Downloaded indexmap v2.14.2
+  Downloaded toml_edit v0.25.15+spec-1.1.0
+  Downloaded rayon v1.12.0
+  Downloaded smallvec v1.16.2
+  Downloaded once_cell v1.21.4
+  Downloaded encoding_rs v0.8.42
+  Downloaded parking_lot v0.12.5
+  Downloaded rstar v0.12.2
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded heapless v0.8.0
+  Downloaded parking_lot_core v0.9.12
+  Downloaded polling v3.11.0
+  Downloaded linebender_resource_handle v0.1.1
+  Downloaded num_enum v0.7.6
+  Downloaded ordered-float v5.5.0
+  Downloaded rustc-hash v1.1.0
+  Downloaded shlex v2.0.1
+  Downloaded winnow v1.0.4
+  Downloaded jni-macros v0.22.4
+  Downloaded android_logger v0.15.1
+  Downloaded nohash-hasher v0.2.0
+  Downloaded polycool v0.4.0
+  Downloaded smithay-clipboard v0.7.3
+  Downloaded jobserver v0.1.35
+  Downloaded simd-adler32 v0.3.10
+  Downloaded anyhow v1.0.104
+  Downloaded glifo v0.2.0
+  Downloaded same-file v1.0.6
+  Downloaded siphasher v1.0.4
+  Downloaded unicode-ident v1.0.26
+  Downloaded minimal-lexical v0.2.1
+  Downloaded miniz_oxide v0.9.1
+  Downloaded rayon-core v1.13.0
+  Downloaded guillotiere v0.7.0
+  Downloaded semver v1.0.28
+  Downloaded fax v0.2.7
+  Downloaded naga-types v30.0.1
+  Downloaded wayland-csd-frame v0.3.0
+  Downloaded lock_api v0.4.14
+  Downloaded log v0.4.34
+  Downloaded toml_parser v1.1.3+spec-1.1.0
+  Downloaded multiversion_no_op v1.0.0
+  Downloaded smithay-client-toolkit v0.20.0
+  Downloaded web-time v1.1.0
+  Downloaded serde_json v1.0.151
+  Downloaded pollster v1.0.1
+  Downloaded rustc_version v0.4.1
+  Downloaded wayland-protocols-experimental v20250721.0.1
+  Downloaded xkeysym v0.2.1
+  Downloaded arrayref v0.3.9
+  Downloaded litrs v1.0.0
+  Downloaded allocator-api2 v0.2.21
+  Downloaded wgpu-types v30.0.1
+  Downloaded raw-window-handle v0.6.2
+  Downloaded xcursor v0.3.11
+  Downloaded phf v0.11.3
+  Downloaded bitflags v1.3.2
+  Downloaded jni-sys v0.3.1
+  Downloaded self_cell v1.3.0
+  Downloaded simdutf8 v0.1.5
+  Downloaded android-properties v0.2.2
+  Downloaded bit-vec v0.9.1
+  Downloaded ecolor v0.36.2
+  Downloaded moxcms v0.8.1
+  Downloaded renderdoc-sys v1.1.0
+  Downloaded version_check v0.9.5
+  Downloaded core_detect v1.0.0
+  Downloaded egui-wgpu v0.36.2
+  Downloaded android-activity v0.6.1
+  Downloaded codespan-reporting v0.13.1
+  Downloaded color v0.3.3
+  Downloaded ryu v1.0.23
+  Downloaded toml v1.1.6+spec-1.1.0
+  Downloaded unicode-bidi v0.3.18
+  Downloaded uuid v1.27.0
+  Downloaded wayland-backend v0.3.17
+  Downloaded wayland-client v0.31.15
+  Downloaded android_system_properties v0.1.6
+  Downloaded cfg_aliases v0.2.2
+  Downloaded wayland-protocols v0.32.13
+  Downloaded wayland-protocols-wlr v0.3.12
+  Downloaded png v0.17.16
+  Downloaded wgpu-core-deps-windows-linux-android v30.0.1
+  Downloaded dlib v0.5.3
+  Downloaded num_enum_derive v0.7.6
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded wgpu-naga-bridge v30.0.1
+  Downloaded cesu8 v1.1.0
+  Downloaded combine v4.6.8
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded bit-set v0.10.0
+  Downloaded dpi v0.1.2
+  Downloaded adler2 v2.0.1
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded ron v0.12.2
+  Downloaded simd_cesu8 v1.2.0
+  Downloaded x11rb-protocol v0.13.2
+  Downloaded zune-jpeg v0.5.15
+  Downloaded calloop v0.13.0
+  Downloaded calloop v0.14.5
+  Downloaded eframe v0.36.2
+  Downloaded x11rb v0.13.2
+  Downloaded zmij v1.0.23
+  Downloaded zerocopy-derive v0.8.61
+  Downloaded kurbo v0.13.1
+  Downloaded ndk-sys v0.6.0+11769913
+  Downloaded nom v7.1.3
+  Downloaded memchr v2.8.3
+  Downloaded percent-encoding v2.3.2
+  Downloaded quick-xml v0.41.0
+  Downloaded wgpu-hal v30.0.1
+  Downloaded wgpu-core v30.0.1
+  Downloaded profiling v1.0.18
+  Downloaded arrayvec v0.7.8
+  Downloaded bytemuck v1.25.2
+  Downloaded byteorder v1.5.0
+  Downloaded zerocopy v0.8.61
+  Downloaded zune-core v0.5.3
+  Downloaded calloop-wayland-source v0.4.1
+  Downloaded crc32fast v1.5.2
+  Downloaded libm v0.2.16
+  Downloaded type-map v0.5.1
+  Downloaded document-features v0.2.12
+  Downloaded vello_common v0.1.0
+  Downloaded serde v1.0.229
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded wgpu v30.0.1
+  Downloaded miniz_oxide v0.8.9
+  Downloaded ndk-context v0.1.1
+  Downloaded bytes v1.12.1
+  Downloaded serde_derive v1.0.229
+  Downloaded pkg-config v0.3.34
+  Downloaded read-fonts v0.41.0
+  Downloaded skrifa v0.47.0
+  Downloaded ash v0.38.0+1.3.281
+  Downloaded png v0.18.1
+  Downloaded rustversion v1.0.23
+  Downloaded byteorder-lite v0.1.0
+  Downloaded read-fonts v0.44.0
+  Downloaded serde_core v1.0.229
+  Downloaded oem_cp v2.1.2
+  Downloaded slab v0.4.12
+  Downloaded naga v30.0.1
+  Downloaded skrifa v0.44.0
+  Downloaded winit v0.30.13
+  Downloaded jni-sys v0.4.1
+  Downloaded libloading v0.8.9
+  Downloaded lyon_path v1.0.19
+  Downloaded spirv v0.4.0+sdk-1.4.341.0
+  Downloaded lyon_geom v1.0.19
+  Downloaded libc v0.2.190
+  Downloaded linux-raw-sys v0.12.1
+  Downloaded pxfm v0.1.30
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling cfg-if v1.0.5
+   Compiling thiserror v2.0.21
+   Compiling libm v0.2.16
+   Compiling autocfg v1.5.1
+   Compiling syn v3.0.6
+   Compiling syn v2.0.119
+   Compiling num-traits v0.2.19
+   Compiling log v0.4.34
+   Compiling libc v0.2.190
+   Compiling serde_derive v1.0.229
+   Compiling bytemuck_derive v1.12.1
+   Compiling bytemuck v1.25.2
+   Compiling thiserror-impl v2.0.21
+   Compiling bitflags v2.13.2
+   Compiling once_cell v1.21.4
+   Compiling arrayvec v0.7.8
+   Compiling memchr v2.8.3
+   Compiling foldhash v0.2.0
+   Compiling smallvec v1.16.2
+   Compiling cfg_aliases v0.2.2
+   Compiling hashbrown v0.17.1
+   Compiling scopeguard v1.2.0
+   Compiling rustversion v1.0.23
+   Compiling zerocopy v0.8.61
+   Compiling equivalent v1.0.2
+   Compiling font-types v0.12.6
+   Compiling euclid v0.22.14
+   Compiling zerocopy-derive v0.8.61
+   Compiling jni-sys-macros v0.4.1
+   Compiling simd-adler32 v0.3.10
+   Compiling jni-sys v0.4.1
+   Compiling jni-sys v0.3.1
+   Compiling winnow v1.0.4
+   Compiling indexmap v2.14.2
+   Compiling toml_datetime v1.1.1+spec-1.1.0
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.2
+   Compiling parking_lot_core v0.9.12
+   Compiling toml_parser v1.1.3+spec-1.1.0
+   Compiling simdutf8 v0.1.5
+   Compiling zmij v1.0.23
+   Compiling read-fonts v0.41.0
+   Compiling either v1.19.0
+   Compiling raw-window-handle v0.6.2
+   Compiling miniz_oxide v0.9.1
+   Compiling lock_api v0.4.14
+   Compiling libloading v0.8.9
+   Compiling serde_json v1.0.151
+   Compiling crossbeam-utils v0.8.23
+   Compiling parking_lot v0.12.5
+   Compiling flate2 v1.1.10
+   Compiling ndk-sys v0.6.0+11769913
+   Compiling polycool v0.4.0
+   Compiling rustc-hash v1.1.0
+   Compiling semver v1.0.28
+   Compiling crossbeam-epoch v0.9.21
+   Compiling profiling v1.0.18
+   Compiling rustc_version v0.4.1
+   Compiling naga-types v30.0.1
+   Compiling kurbo v0.13.1
+   Compiling toml_edit v0.25.15+spec-1.1.0
+   Compiling naga v30.0.1
+   Compiling color v0.3.3
+   Compiling thiserror v1.0.69
+   Compiling version_check v0.9.5
+   Compiling unicode-width v0.2.2
+   Compiling ash v0.38.0+1.3.281
+   Compiling linebender_resource_handle v0.1.1
+   Compiling same-file v1.0.6
+   Compiling pkg-config v0.3.34
+   Compiling crossbeam-deque v0.8.8
+   Compiling bit-vec v0.9.1
+   Compiling wayland-sys v0.31.11
+   Compiling harfrust v0.12.0
+   Compiling bit-set v0.10.0
+   Compiling walkdir v2.5.0
+   Compiling peniko v0.6.1
+   Compiling codespan-reporting v0.13.1
+   Compiling ahash v0.8.12
+   Compiling jobserver v0.1.35
+   Compiling proc-macro-crate v3.5.0
+   Compiling jni-macros v0.22.4
+   Compiling half v2.7.1
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling guillotiere v0.7.0
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling thiserror-impl v1.0.69
+   Compiling typeid v1.0.3
+   Compiling find-msvc-tools v0.1.14
+   Compiling allocator-api2 v0.2.21
+   Compiling khronos-egl v6.0.0
+   Compiling rayon-core v1.13.0
+   Compiling fearless_simd v0.4.1
+   Compiling itoa v1.0.18
+   Compiling bytes v1.12.1
+   Compiling shlex v2.0.1
+   Compiling static_assertions v1.1.0
+   Compiling unicode-general-category v1.1.0
+   Compiling wgpu-types v30.0.1
+   Compiling vello_common v0.1.0
+   Compiling simd_cesu8 v1.2.0
+   Compiling cc v1.6.0
+   Compiling combine v4.6.8
+   Compiling hashbrown v0.16.1
+   Compiling num_enum_derive v0.7.6
+   Compiling jni v0.22.4
+   Compiling dlib v0.5.3
+   Compiling encoding_rs v0.8.42
+   Compiling wgpu-hal v30.0.1
+   Compiling emath v0.36.2
+   Compiling byteorder v1.5.0
+   Compiling presser v0.3.1
+   Compiling ecolor v0.36.2
+   Compiling num_enum v0.7.6
+   Compiling android-activity v0.6.1
+   Compiling vello_cpu v0.1.0
+   Compiling skrifa v0.44.0
+   Compiling gpu-allocator v0.28.0
+   Compiling wgpu-naga-bridge v30.0.1
+   Compiling android_system_properties v0.1.6
+   Compiling cadcraft-geom v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/geom)
+   Compiling ordered-float v5.5.0
+   Compiling enumn v0.1.14
+   Compiling uuid v1.27.0
+   Compiling self_cell v1.3.0
+   Compiling renderdoc-sys v1.1.0
+   Compiling nohash-hasher v0.2.0
+   Compiling web-time v1.1.0
+   Compiling multiversion_no_op v1.0.0
+   Compiling glow v0.17.0
+   Compiling unicode-segmentation v1.13.3
+   Compiling epaint_default_fonts v0.36.2
+   Compiling epaint v0.36.2
+   Compiling accesskit v0.24.1
+   Compiling ron v0.12.2
+   Compiling rayon v1.12.0
+   Compiling ndk v0.9.0
+   Compiling itertools v0.15.0
+   Compiling lyon_geom v1.0.19
+   Compiling read-fonts v0.44.0
+   Compiling wgpu-core v30.0.1
+   Compiling winit v0.30.13
+   Compiling cadcraft-color v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/color)
+   Compiling arrayref v0.3.9
+   Compiling cadcraft-fonts v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/fonts)
+   Compiling bitflags v1.3.2
+   Compiling ndk-context v0.1.1
+   Compiling android-properties v0.2.2
+   Compiling litrs v1.0.0
+   Compiling pin-project-lite v0.2.17
+   Compiling strict-num v0.1.1
+   Compiling tracing-core v0.1.36
+   Compiling siphasher v1.0.4
+   Compiling phf_shared v0.11.3
+   Compiling tracing v0.1.44
+   Compiling document-features v0.2.12
+   Compiling tiny-skia-path v0.11.4
+   Compiling png v0.17.16
+   Compiling cadcraft-doc v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/doc)
+   Compiling egui v0.36.2
+   Compiling skrifa v0.47.0
+   Compiling lyon_path v1.0.19
+   Compiling wgpu-core-deps-windows-linux-android v30.0.1
+   Compiling wgpu v30.0.1
+   Compiling cursor-icon v1.2.0
+   Compiling dpi v0.1.2
+   Compiling unicode-bidi v0.3.18
+   Compiling heapless v0.8.0
+   Compiling float_next_after v1.0.0
+   Compiling anyhow v1.0.104
+   Compiling smol_str v0.2.2
+   Compiling lyon_tessellation v1.0.22
+   Compiling tiny-skia v0.11.4
+   Compiling phf v0.11.3
+   Compiling hash32 v0.3.1
+   Compiling serde_spanned v1.1.1
+   Compiling aho-corasick v1.1.5
+   Compiling stable_deref_trait v1.2.1
+   Compiling rustc-hash v2.1.3
+   Compiling toml_writer v1.1.2+spec-1.1.0
+   Compiling zune-core v0.5.3
+   Compiling pxfm v0.1.30
+   Compiling regex-syntax v0.8.12
+   Compiling minimal-lexical v0.2.1
+   Compiling nom v7.1.3
+   Compiling regex-automata v0.4.19
+   Compiling moxcms v0.8.1
+   Compiling zune-jpeg v0.5.15
+   Compiling toml v1.1.6+spec-1.1.0
+   Compiling type-map v0.5.1
+   Compiling oem_cp v2.1.2
+   Compiling cadcraft-render v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/render)
+   Compiling cadcraft-dxf v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/dxf)
+   Compiling png v0.18.1
+   Compiling memmap2 v0.9.11
+   Compiling byteorder-lite v0.1.0
+   Compiling ryu v1.0.23
+   Compiling acadrust v0.6.4
+   Compiling image v0.25.10
+   Compiling egui-wgpu v0.36.2
+   Compiling rstar v0.12.2
+   Compiling cadcraft-ui-egui v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/ui-egui)
+   Compiling regex v1.13.2
+   Compiling cadcraft-constraints v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/constraints)
+   Compiling craft-docpath v0.1.0 (https://github.com/storytold/craft-libs?rev=82a24b006eefa036b43c09a67fb9a3fbd17ffe63#82a24b00)
+   Compiling cadcraft-engine v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/engine)
+   Compiling env_filter v0.1.4
+   Compiling egui-winit v0.36.2
+   Compiling craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=5c874d51eeb3de70e735c8ce87a59a7dedd47675#5c874d51)
+   Compiling quick-xml v0.41.0
+   Compiling android_log-sys v0.3.2
+   Compiling pollster v1.0.1
+   Compiling cesu8 v1.1.0
+   Compiling jni v0.21.1
+   Compiling eframe v0.36.2
+   Compiling cadcraft-dwg v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/dwg)
+   Compiling cadcraft-io v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/crates/io)
+   Compiling android_logger v0.15.1
+   Compiling cadcraft-android v0.9.0 (/home/runner/work/cadcraft_mobile/cadcraft_mobile/apps/cadcraft-android)
+    Finished `release` profile [optimized] target(s) in 4m 38s
+ 'lib/arm64-v8a/libcadcraft_android.so'...
+Verifying alignment of /home/runner/work/cadcraft_mobile/cadcraft_mobile/target/release/apk/cadcraft-mobile.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1248 res/mipmap-hdpi-v4/ic_launcher.png (OK)
+    5708 res/mipmap-mdpi-v4/ic_launcher.png (OK)
+    9184 res/mipmap-xhdpi-v4/ic_launcher.png (OK)
+   17268 res/mipmap-xxhdpi-v4/ic_launcher.png (OK)
+   33464 res/mipmap-xxxhdpi-v4/ic_launcher.png (OK)
+   49636 resources.arsc (OK)
+   50898 lib/arm64-v8a/libcadcraft_android.so (OK - compressed)
+Verification successful
+Signing `/home/runner/work/cadcraft_mobile/cadcraft_mobile/target/release/apk/cadcraft-mobile.apk` with keystore `/home/runner/work/cadcraft_mobile/cadcraft_mobile/apps/cadcraft-android/signing/cadcraft-mobile.p12`
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
